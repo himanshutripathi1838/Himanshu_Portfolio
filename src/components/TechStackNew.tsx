@@ -39,7 +39,7 @@ const techStack: TechItem[][] = [
   // Row 4 - 4 items (AI / ML & Version Control)
   [
     { name: "OpenCV", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg", url: "https://opencv.org" },
-    { name: "YOLOv8", icon: "/images/yolov8.png", url: "https://docs.ultralytics.com" },
+    { name: "YOLOv8", icon: `${import.meta.env.BASE_URL}images/yolov8.png`, url: "https://docs.ultralytics.com" },
     { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg", url: "https://git-scm.com" },
     { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg", url: "https://github.com" },
   ],
@@ -63,7 +63,7 @@ const TechStackNew = () => {
           playsInline
           className="techstack-video"
         >
-          <source src="/video/video.webm" type="video/webm" />
+          <source src={`${import.meta.env.BASE_URL}video/video.webm`} type="video/webm" />
         </video>
         {/* Dark Overlay */}
         <div className="techstack-overlay"></div>
