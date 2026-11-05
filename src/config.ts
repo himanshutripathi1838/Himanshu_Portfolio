@@ -1,192 +1,189 @@
 export const config = {
-    developer: {
-        name: "Redoyanul",
-        fullName: "Redoyanul Haque",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
-    },
-    social: {
-        github: "red1-for-hek",
-        email: "redoyanul1234@gmail.com",
-        location: "Bangladesh"
-    },
-    about: {
-        title: "About Me",
-        description: "I am a self-taught AI & Full-Stack Developer from Bangladesh. I build intelligent systems, chatbots, and modern web applications. My expertise includes Machine Learning, Deep Learning, NLP, and Full-Stack Web Development with React, Node.js, and Python. Currently building next-gen AI Agents and JARVIS-like Personal Assistants. I have a competitive programming mindset and a deep passion for automation. Code is poetry, AI is the canvas."
-    },
-    experiences: [
-        {
-            position: "Learning Something New",
-            company: "Self-Development",
-            period: "2025 - Present",
-            location: "Bangladesh",
-            description: "Continuously exploring emerging technologies, researching advanced AI systems, and pushing the boundaries of what's possible in tech.",
-            responsibilities: [
-                "Researching cutting-edge AI and ML technologies",
-                "Experimenting with new frameworks and tools",
-                "Contributing to open-source projects",
-                "Building innovative personal projects"
-            ],
-            technologies: ["Research", "Innovation", "Open Source", "New Tech"]
-        },
-        {
-            position: "AI Engineer",
-            company: "Freelance & Projects",
-            period: "2025",
-            location: "Bangladesh",
-            description: "Developing intelligent AI systems, chatbots, and machine learning solutions. Building next-gen conversational AI agents and JARVIS-like personal assistants.",
-            responsibilities: [
-                "Building AI-powered chatbots and conversational agents",
-                "Developing machine learning models with TensorFlow and PyTorch",
-                "Working with LLMs and transformer architectures",
-                "Creating autonomous AI systems and automation tools"
-            ],
-            technologies: ["Python", "TensorFlow", "PyTorch", "LLMs", "NLP", "AI Agents"]
-        },
-        {
-            position: "Full-Stack Developer",
-            company: "Freelance & Projects",
-            period: "2024",
-            location: "Bangladesh",
-            description: "Built complete web applications from frontend to backend. Developed responsive UIs, RESTful APIs, and database solutions for various clients and projects.",
-            responsibilities: [
-                "Developing full-stack web applications using React and Node.js",
-                "Building RESTful APIs and integrating databases",
-                "Creating responsive and interactive user interfaces",
-                "Deploying and maintaining web applications"
-            ],
-            technologies: ["React", "Node.js", "MongoDB", "Express", "Next.js", "TypeScript"]
-        },
-        {
-            position: "Python Developer",
-            company: "Self-Taught & Projects",
-            period: "2023",
-            location: "Bangladesh",
-            description: "Dove deep into Python programming, building automation scripts, bots, and mastering the fundamentals of software development and problem-solving.",
-            responsibilities: [
-                "Learning Python programming and core concepts",
-                "Building automation scripts and Discord bots",
-                "Exploring data structures and algorithms",
-                "Participating in competitive programming"
-            ],
-            technologies: ["Python", "Automation", "Scripting", "Discord.py", "Problem Solving"]
-        },
-        {
-            position: "Graphic Designer",
-            company: "Freelance",
-            period: "2022",
-            location: "Bangladesh",
-            description: "Started my creative journey as a graphic designer, creating logos, banners, and visual content. This sparked my passion for technology and digital creation.",
-            responsibilities: [
-                "Designing logos and brand identity materials",
-                "Creating social media graphics and banners",
-                "Working with clients on creative projects",
-                "Learning design principles and visual aesthetics"
-            ],
-            technologies: ["Photoshop", "Illustrator", "Canva", "Figma", "Visual Design"]
-        },
-        {
-            position: "Microsoft Office",
-            company: "Begin Learning",
-            period: "2021",
-            location: "Bangladesh",
-            description: "Started my journey into the digital world by learning Microsoft Office tools. This foundational step introduced me to computers and sparked my curiosity for technology.",
-            responsibilities: [
-                "Learning Microsoft Word, Excel, and PowerPoint",
-                "Creating documents and presentations",
-                "Understanding basic computer operations",
-                "Building foundational digital skills"
-            ],
-            technologies: ["MS Word", "MS Excel", "MS PowerPoint", "Computer Basics"]
-        }
+  developer: {
+    name: "Himanshu",
+    fullName: "Himanshu Tripathi",
+    title: "Software Engineer",
+    description: "Software Engineer building production-ready full-stack applications and computer vision systems with the MERN stack, Python, YOLOv8, and OpenCV.",
+  },
+  social: {
+    github: "himanshutripathi1838",
+    email: "himanshutripathi1838@gmail.com",
+    location: "Bhopal, Madhya Pradesh, India",
+  },
+  about: {
+    title: "About Me",
+    paragraphs: [
+      "I am a Software Engineer and Full-Stack Developer from India. I build modern web applications, scalable backend systems, and AI-powered computer vision solutions. My expertise includes React.js, Node.js, Express.js, MongoDB, Python, and YOLOv8. Currently working as a Software Engineer Trainee at Prudent Systems, I contribute to software development, frontend and backend implementation, API integration, and application testing. I enjoy solving complex problems, building impactful projects, and continuously exploring new technologies.",
     ],
-    projects: [
-        {
-            id: 1,
-            title: "Drishti",
-            category: "AI / LLM",
-            technologies: "Python, PyTorch, Transformers, FastAPI, React, MongoDB",
-            image: "/images/Drishti.png",
-            description: "Bangladesh's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali.",
-            link: "https://huggingface.co/red1-for-hek/drishti-ilm-x1"
-        },
-        {
-            id: 2,
-            title: "VoteChain",
-            category: "Blockchain",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask, Node.js",
-            image: "/images/VoteChain.png",
-            description: "A decentralized election system built on blockchain technology ensuring transparent, tamper-proof, and verifiable voting. Features smart contracts for vote integrity and real-time result tracking.",
-            link: "https://github.com/red1-for-hek/smart-election-by-blockchain"
-        },
-        {
-            id: 4,
-            title: "Flood Spaces 2.0",
-            category: "AI / ML",
-            technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
-            image: "/images/FloodSpaces.png",
-            description: "Predicts flood risks across Bangladesh up to one month in advance and sends early alerts to help people prepare.",
-            link: "https://github.com/red1-for-hek/Flood-Spaces-2.0"
-        },
-        {
-            id: 5,
-            title: "Phoenix 3.0",
-            category: "AI Assistant",
-            technologies: "Python, Speech Recognition, PyAutoGUI, OpenAI API, Tkinter",
-            image: "/images/Phoenix3.0.png",
-            description: "A JARVIS-inspired personal AI desktop assistant. Controls system functions, manages tasks, answers queries, automates workflows, and provides voice-activated computing experience.",
-            link: "https://github.com/red1-for-hek/phoenix3.0"
-        },
-        {
-            id: 6,
-            title: "RedxChess",
-            category: "AI / Game Engine",
-            technologies: "Python, C++, Neural Networks, Bitboards, UCI Protocol",
-            image: "/images/RedxChess.png",
-            description: "A high-performance chess engine rated 3640 ELO. Features advanced search algorithms, neural network evaluation, and optimized bitboard representation for lightning-fast move generation.",
-            link: "/play"
-        },
-        {
-            id: 7,
-            title: "Prodesk",
-            category: "E-commerce",
-            technologies: "React, Node.js, MongoDB, Express, Stripe",
-            image: "/images/Prodesk.png",
-            description: "A complete e-commerce platform with secure checkout and smooth product browsing.",
-            link: "https://github.com/red1-for-hek/prodesk"
-        },
-        {
-            id: 8,
-            title: "HekTools",
-            category: "Security / Android",
-            technologies: "Kotlin, Android SDK, Firebase, Python, Encryption",
-            image: "/images/hektools.png",
-            description: "An advanced Android monitoring and security research tool. Features remote device management, activity logging, and encrypted data transmission for security testing purposes.",
-            link: ""
-        }
-    ],
-    contact: {
-        email: "redoyanul1234@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+  },
+  experiences: [
+    {
+      position: "Software Engineer Trainee",
+      company: "Prudent Systems Pvt. Ltd.",
+      period: "Present",
+      location: "India",
+      description: "Working as a Software Engineer Trainee, contributing to software development, frontend and backend implementation, API integration, and application testing. Collaborating with the team to develop reliable, maintainable, and user-friendly software solutions while continuously improving technical skills and development practices.",
+      responsibilities: [
+        "Contributing to frontend and backend implementation",
+        "Integrating APIs and testing applications",
+        "Building reliable and maintainable software",
+        "Collaborating with the development team",
+      ],
+      technologies: ["Frontend", "Backend", "API Integration", "Application Testing"],
     },
-    skills: {
-        develop: {
-            title: "AI DEVELOPER",
-            description: "Building intelligent systems & AI solutions",
-            details: "Developing AI agents, chatbots, and machine learning models using Python, TensorFlow, and PyTorch. Specializing in LLMs, NLP, deep learning, and autonomous systems.",
-            tools: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Scikit-learn", "LLMs", "NLP", "Deep Learning", "Chatbots", "AI Agents"]
-        },
-        design: {
-            title: "FULL-STACK",
-            description: "Modern web development & scalable applications",
-            details: "Building responsive and performant web applications using React, Next.js, Node.js, and databases. Creating seamless user experiences with modern UI/UX principles.",
-            tools: ["React", "Next.js", "Node.js", "TypeScript", "MongoDB", "PostgreSQL", "TailwindCSS", "REST APIs", "Docker", "Git"]
-        }
-    }
+    {
+      position: "AI/ML Intern",
+      company: "Prudent Systems Pvt. Ltd.",
+      period: "2026",
+      location: "India",
+      description: "Built a railway pole detection system with Python, YOLOv8, and OpenCV. Trained the model to approximately 90% detection accuracy, prepared 500+ annotated images, and improved generalization through data augmentation while collaborating with a cross-functional engineering team.",
+      responsibilities: [
+        "Engineered and trained a YOLOv8 object detection model",
+        "Annotated and preprocessed more than 500 images",
+        "Improved model generalization and reduced false positives",
+        "Integrated the detection pipeline into existing workflows",
+      ],
+      technologies: ["Python", "YOLOv8", "OpenCV", "Data Augmentation"],
+    },
+    {
+      position: "B.Tech, Computer Science Engineering",
+      company: "Sagar Institute of Science & Technology, Bhopal",
+      period: "2022 - 2026",
+      location: "Bhopal, Madhya Pradesh, India",
+      description: "B.Tech in Computer Science Engineering, 2022-2026. CGPA: 7.53 / 10.",
+      responsibilities: ["Data Structures and Algorithms", "Object-Oriented Programming", "Database Management Systems", "MERN stack development"],
+      technologies: ["C++", "Python", "JavaScript", "DBMS", "MERN"],
+    },
+    {
+      position: "Class XII",
+      company: "Madhya Pradesh Board of Secondary Education",
+      period: "2022",
+      location: "Madhya Pradesh, India",
+      description: "Completed Class XII in 2022 with 75.2%.",
+      responsibilities: ["Class XII: 75.2% (2022)"],
+      technologies: ["Class XII"],
+    },
+    {
+      position: "Class X",
+      company: "Madhya Pradesh Board of Secondary Education",
+      period: "2020",
+      location: "Madhya Pradesh, India",
+      description: "Completed Class X in 2020 with 81.25%.",
+      responsibilities: ["Class X: 81.25% (2020)"],
+      technologies: ["Class X"],
+    },
+  ],
+  projects: [
+    {
+      id: 1,
+      title: "Healthcare Consultation Platform",
+      category: "Full-Stack Healthcare",
+      technologies: "React.js, Node.js, Express.js, MongoDB, JWT, RBAC",
+      image: "/images/CareConnect.png",
+      description: "A doctor-booking and consultation platform with 10+ RESTful APIs, secure patient and doctor access, consultation tracking, and an optimized React interface.",
+      link: "https://care-connect-ten-alpha.vercel.app/",
+    },
+    {
+      id: 2,
+      title: "Shiftlyin",
+      category: "Job Marketplace",
+      technologies: "React, TypeScript, Vite, Tailwind CSS, Node.js, Firebase, Cloudinary",
+      image: "/images/Shiftlyin.png",
+      description: "A smart part-time job marketplace connecting verified students with local businesses, featuring role-based dashboards, real-time applications, chat, GPS attendance, and wallet management.",
+      link: "https://shiftlyin.vercel.app/",
+    },
+    {
+      id: 3,
+      title: "Agridoot — Agriculture Management Portal",
+      category: "Full-Stack Agriculture",
+      technologies: "JavaScript, HTML5, CSS3, Node.js, SQLite/Turso, REST API, Render, GitHub",
+      image: "/images/AgriDoot.png",
+      description: "A full-stack role-based agriculture management portal with hierarchical access (Agridoot → NGO → FPO → CRP → Farmer), secure mobile/referral login, crop records, itemized expense tracking, dynamic charts, reports, and Turso Cloud SQLite database deployed on Render.",
+      link: "https://agridoot.onrender.com",
+    },
+    {
+      id: 4,
+      title: "KidSafe Tracker",
+      category: "React Native / Mobile App",
+      technologies: "React Native, Expo, TypeScript, MQTT, REST APIs, Google Maps",
+      image: "/images/KidSafeTracker.png",
+      description: "A cross-platform parent app for child location monitoring and safety alerts with Google Maps tracking, MQTT real-time device telemetry, secure auth, and push notifications.",
+      link: "",
+    },
+    {
+      id: 5,
+      title: "Railway Pole Detection",
+      category: "Computer Vision",
+      technologies: "Python, YOLOv8, OpenCV, Data Augmentation",
+      image: "/images/RailwayTPDetection-v2.png",
+      description: "A computer vision pipeline trained on 500+ annotated images to detect railway poles and identify TP numbers in real-world railway imagery with approximately 90% accuracy.",
+      link: "",
+    },
+    {
+      id: 6,
+      title: "Kailora Labs",
+      category: "Technology & Innovation",
+      technologies: "React.js, TypeScript, Tailwind CSS, Node.js, Express.js",
+      image: "/images/KailoraLabs.png",
+      description: "A technology and innovation brand building scalable, user-focused software, AI-powered applications, IoT systems, electronics, automation technologies, and modern digital products.",
+      link: "https://www.kailoralabs.com/",
+    },
+    {
+      id: 7,
+      title: "Prudent Systems Website",
+      category: "Corporate Website Design",
+      technologies: "React.js, TypeScript, Responsive UI, Modern Web Design",
+      image: "/images/PrudentSystems.png",
+      description: "Designed the corporate website for Prudent Systems Pvt. Ltd., creating a modern, responsive interface that presents the company's industrial IoT, sensing, monitoring, automation, and software solutions.",
+      link: "https://reliable-chimera-6f7337.netlify.app/",
+    },
+    {
+      id: 8,
+      title: "VDECK",
+      category: "Premium Card Games",
+      technologies: "React Native, TypeScript, Zustand, SQLite, React Navigation",
+      image: "/images/VDeck-HD-v2.png",
+      description: "A premium mobile card-game application with emerald-green and metallic-gold branding, modular Call Break architecture, reusable playing cards and game screens, local persistence, and Offline/Online mode selection designed to scale to Teen Patti and Andar Bahar.",
+      link: "",
+    },
+    {
+      id: 9,
+      title: "Omni_Docs",
+      category: "AI Document Processing",
+      technologies: "React.js, Tailwind CSS, Python, FastAPI, SQLAlchemy, SQLite, PyMuPDF, Pillow",
+      image: "/images/OmniDocs.png",
+      description: "An AI-powered, full-stack document workspace for uploads, text extraction, image processing, and natural-language-driven operations across multiple document formats.",
+      link: "",
+    },
+    {
+      id: 10,
+      title: "Pooja Pandit",
+      category: "Online Puja Booking",
+      technologies: "React.js, Tailwind CSS, Node.js, Express.js, Database Technologies",
+      image: "/images/PoojaPandit.png",
+      description: "A user-friendly digital platform concept that connects users with pandits for puja services, religious ceremonies, and spiritual rituals through listings, service management, API integration, and online booking.",
+      link: "",
+    },
+  ],
+  contact: {
+    email: "himanshutripathi1838@gmail.com",
+    phone: "+91 7067991838",
+    github: "https://github.com/himanshutripathi1838",
+    linkedin: "https://linkedin.com/in/himanshu-tripathi-454343259",
+    resume: "/Himanshu_Tripathi.pdf",
+  },
+  skills: {
+    develop: {
+      title: "FULL-STACK",
+      description: "Secure, responsive web applications",
+      details: "Building end-to-end web products with React, React Native, Node.js, Express, RESTful APIs, authentication, role-based access control, and relational or NoSQL databases.",
+      tools: ["React.js", "React Native", "TypeScript", "Node.js", "Express.js", "MongoDB", "MySQL", "SQLite", "Tailwind CSS", "REST APIs", "JWT", "RBAC"],
+    },
+    design: {
+      title: "AI / COMPUTER VISION",
+      description: "Practical visual intelligence systems",
+      details: "Training and improving object detection pipelines with Python, YOLOv8, OpenCV, annotated datasets, and data augmentation for reliable real-world results.",
+      tools: ["Python", "YOLOv8", "OpenCV", "Object Detection", "Data Augmentation", "Git", "GitHub", "Postman", "VS Code", "Vercel"],
+    },
+  },
 };
-
-

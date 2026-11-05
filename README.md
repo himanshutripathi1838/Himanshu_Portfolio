@@ -1,57 +1,41 @@
-# 🚀 3D Developer Portfolio Website (React + TypeScript + Three.js)
-
-[![3D portfolio preview (click to watch video)](./Screenshot_2026-04-08_22-10-00.png)](./video.mp4)
+# 🚀 Himanshu Tripathi — 3D Developer Portfolio
 
 A modern, high-performance **3D developer portfolio website** built with **React**, **TypeScript**, **Three.js**, **GSAP**, and **WebGL**.
 
-If you’re a developer looking for a **portfolio template** that feels premium, interactive, and memorable—this repo is for you.
-
-> Live preview: https://www.redoyanulhaque.me/
-
 ---
 
-## ✨ Highlights
+## ✨ Features
 
-- **3D / WebGL experience** powered by **Three.js**
-- Smooth animations with **GSAP**
-- Modern **React + TypeScript** codebase
-- Fast, responsive UI (desktop + mobile)
-- Designed for developers, engineers, programmers, and creators
+- **Interactive 3D / WebGL Experience**: 3D character and interactive scene powered by **Three.js** and **React Three Fiber**.
+- **Smooth GSAP Animations**: Custom scroll, reveal, and hero animations.
+- **Dynamic Work & Showcase**: Featuring real-world Full-Stack, AI, and Computer Vision projects (Agridoot, CareConnect, Shiftlyin, Railway Track Detection, etc.).
+- **Interactive Tech Stack**: Inverted pyramid showcasing full-stack and modern web technologies matching Himanshu's resume.
+- **AI Chatbot & Mini-Game**: Interactive conversational assistant and built-in chess game.
+- **Fully Responsive**: Optimized for desktop, laptop, tablet, and mobile screens.
 
 ---
 
 ## 🧰 Tech Stack
 
-- **React**
-- **TypeScript**
-- **Three.js / WebGL**
-- **GSAP**
-- **HTML / CSS / JavaScript**
+- **Frontend**: React 18, TypeScript, Vite, Tailwind/Modern CSS, GSAP
+- **3D & Graphics**: Three.js, React Three Fiber, React Three Drei, WebGL, Draco
+- **Full-Stack & Backend**: Node.js, Express.js, REST APIs, Groq Cloud API
+- **Deployment**: Vercel
 
 ---
 
 ## 🚀 Getting Started
 
-### 1) Clone
+### 1) Run locally
 
 ```bash
-git clone https://github.com/red1-for-hek/portfolio-website.git
 cd portfolio-website
-```
-
-### 2) Install
-
-```bash
-npm install
-```
-
-### 3) Run locally
-
-```bash
 npm run dev
 ```
 
-### 4) Build
+The app will run at `http://localhost:5173/`.
+
+### 2) Build for production
 
 ```bash
 npm run build
@@ -59,41 +43,15 @@ npm run build
 
 ---
 
-## 🧩 Customize (Quick Guide)
+## 👨‍💻 Author
 
-Typical things you’ll want to update:
-
-- **Your name + hero section text**
-- **Projects list**
-- **Social links** (GitHub, LinkedIn, email)
-- **SEO meta title/description**
-
----
-
-## ⭐ Support
-
-If you found this useful:
-
-- Please **star** the repository (it helps a lot)
-- Share it with a friend who needs a portfolio template
-- Sponsor via the **Sponsor** button on GitHub (if available in your region)
-
----
-
-## 🤝 Connect
-
-- LinkedIn: https://www.linkedin.com/in/red1-for-hek/
-
----
-
-## 🏷️ Recommended GitHub Topics (add in repo settings)
-
-Add these topics to improve GitHub search visibility:
-
-`portfolio` `developer-portfolio` `portfolio-website` `portfolio-template` `3d-portfolio` `react` `typescript` `threejs` `webgl` `gsap` `frontend` `vite`
+**Himanshu Tripathi**
+- **GitHub**: [github.com/himanshutripathi1838](https://github.com/himanshutripathi1838)
+- **LinkedIn**: [linkedin.com/in/himanshu-tripathi-4a601524b](https://www.linkedin.com/in/himanshu-tripathi-4a601524b/)
+- **Email**: himanshutripathi1838@gmail.com
 
 ---
 
 ## 🪪 License
 
-This project is open source and available under the **MIT License**. See [LICENSE](LICENSE).
+This project is licensed under the [MIT License](LICENSE).

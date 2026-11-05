@@ -13,31 +13,23 @@ const Landing = ({ children }: PropsWithChildren) => {
         <div className="landing-container">
           <div className="landing-intro">
             <h2>Hello! I'm</h2>
-            <h1>
-              {firstName.toUpperCase()}
-              {' '}
-              <br />
-              {lastName && <span>{lastName.toUpperCase()}</span>}
-            </h1>
+            <div className="landing-name-wrap">
+              <h1 className="landing-name-first">{firstName.toUpperCase()}</h1>
+              {lastName && <h1 className="landing-name-last">{lastName.toUpperCase()}</h1>}
+            </div>
           </div>
           <div className="landing-info">
-            <h3>An</h3>
+            <h3>A</h3>
             <h2 className="landing-info-h2">
-              <div className="landing-h2-1">AI Engineer</div>
+              <span className="landing-h2-1">Software Engineer</span>
             </h2>
-            <h2>
-              <div className="landing-h2-info">Full-Stack Developer</div>
+            <h2 className="landing-info-sub">
+              <span className="landing-h2-info">Full-Stack Developer</span>
             </h2>
           </div>
-          {/* Mobile photo - shows only on mobile when 3D character is hidden */}
+          {/* Mobile identity mark - shown when the 3D character is hidden */}
           <div className="mobile-photo">
-            <img
-              src="/images/mypicnbg.png"
-              alt="Redoyanul Haque"
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-            />
+            <div className="mobile-monogram" aria-label={config.developer.fullName}>HT</div>
           </div>
         </div>
         {children}

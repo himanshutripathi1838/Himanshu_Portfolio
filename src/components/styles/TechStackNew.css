@@ -239,3 +239,20 @@
     margin-top: 3px;
   }
 }
+
+/* Ensure dark logos like Express, GitHub, Vercel and Expo remain clearly visible on dark background */
+.techstack-item img[src*="express"],
+.techstack-item img[src*="github"],
+.techstack-item img[src*="vercel"],
+.techstack-item img[src*="expo"] {
+  filter: invert(1) brightness(1.8);
+  opacity: 0.9;
+}
+
+.techstack-item:hover img[src*="express"],
+.techstack-item:hover img[src*="github"],
+.techstack-item:hover img[src*="vercel"],
+.techstack-item:hover img[src*="expo"] {
+  filter: invert(1);
+  opacity: 1;
+}
