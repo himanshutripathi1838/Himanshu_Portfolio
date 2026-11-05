@@ -2,6 +2,7 @@ import { useState, useCallback, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { Chess, Square, PieceSymbol, Color } from "chess.js";
 import RedoxChessEngine from "../utils/redoxchessEngine";
+import { getHimanshuResponse } from "../utils/himanshuBot";
 import "./Play.css";
 
 // Piece SVG components matching chess.com style with custom colors
@@ -240,49 +241,52 @@ const Play = () => {
   const sendMessage = async () => {
     if (!chatInput.trim()) return;
 
-    const userMessage: ChatMessage = { role: 'user', content: chatInput };
+    const text = chatInput;
+    const userMessage: ChatMessage = { role: 'user', content: text };
     setChatMessages(prev => [...prev, userMessage]);
     setChatInput('');
     setIsTyping(true);
 
     try {
-      const messages = [
-        { role: 'system', content: SYSTEM_PROMPT },
-        ...chatMessages.filter(m => m.role !== 'system').map(m => ({
-          role: m.role,
-          content: m.content
-        })),
-        { role: 'user', content: chatInput }
-      ];
+      let replyContent = '';
+      try {
+        const messages = [
+          { role: 'system', content: SYSTEM_PROMPT },
+          ...chatMessages.filter(m => m.role !== 'system').map(m => ({
+            role: m.role,
+            content: m.content
+          })),
+          { role: 'user', content: text }
+        ];
 
-      const response = await fetch('/api/chat', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          messages: messages,
-        }),
-      });
+        const response = await fetch('/api/chat', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            messages: messages,
+          }),
+        });
 
-      const data = await response.json();
-
-      if (data.choices && data.choices[0]?.message?.content) {
-        const assistantMessage: ChatMessage = {
-          role: 'assistant',
-          content: data.choices[0].message.content
-        };
-        setChatMessages(prev => [...prev, assistantMessage]);
-      } else {
-        throw new Error('Invalid response');
+        if (response.ok) {
+          const data = await response.json();
+          if (data.choices && data.choices[0]?.message?.content) {
+            replyContent = data.choices[0].message.content;
+          }
+        }
+      } catch (err) {
+        // Fall back to client-side smart responder
       }
+
+      if (!replyContent) {
+        replyContent = getHimanshuResponse(text);
+      }
+
+      setChatMessages(prev => [...prev, { role: 'assistant', content: replyContent }]);
     } catch (error) {
       console.error('Chat error:', error);
-      const errorMessage: ChatMessage = {
-        role: 'assistant',
-        content: 'Sorry, having some connection issues. Try again? 😅'
-      };
-      setChatMessages(prev => [...prev, errorMessage]);
+      setChatMessages(prev => [...prev, { role: 'assistant', content: getHimanshuResponse(text) }]);
     } finally {
       setIsTyping(false);
     }
