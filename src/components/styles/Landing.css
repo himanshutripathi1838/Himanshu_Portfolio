@@ -144,6 +144,10 @@
     font-weight: 700;
     letter-spacing: -0.08em;
   }
+
+  .nav-fade {
+    height: 95px;
+  }
 }
 
 .landing-section {

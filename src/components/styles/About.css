@@ -1,35 +1,57 @@
 .about-section {
   display: flex;
   align-items: center;
-  justify-content: left;
-  place-items: center;
+  justify-content: center;
   position: relative;
   opacity: 1;
   height: auto;
   width: var(--cWidth);
-  margin: auto;
+  margin: 0 auto;
+  padding: 64px 0 56px;
+  scroll-margin-top: 105px;
+  box-sizing: border-box;
 }
+
 .about-me {
-  padding: 40px 0px;
-  padding-bottom: 0;
   width: 100%;
-  max-width: calc(100% - 15px);
+  max-width: 100%;
+  padding: 24px 20px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  background: rgba(194, 164, 255, 0.04);
+  border: 1px solid rgba(194, 164, 255, 0.18);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 }
+
 .about-me h3 {
-  font-size: 18px;
+  font-size: 14px;
   text-transform: uppercase;
-  letter-spacing: 4px;
-  font-weight: 400;
+  letter-spacing: 3.5px;
+  font-weight: 600;
   color: var(--accentColor);
-  margin-bottom: 15px;
+  margin: 0 0 14px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-me h3::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  background: var(--accentColor);
+  border-radius: 2px;
 }
 
 .about-me p {
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 26px;
-  letter-spacing: 0.5px;
-  word-spacing: 2px;
+  font-size: clamp(15px, 4vw, 17px);
+  font-weight: 400;
+  line-height: 1.68;
+  letter-spacing: 0.2px;
+  word-spacing: normal;
+  color: rgba(234, 229, 236, 0.92);
+  margin: 0;
 }
 
 .about-me .split-word {
@@ -44,37 +66,50 @@
 @media only screen and (min-width: 600px) {
   .about-section {
     justify-content: center;
+    padding: 80px 0 64px;
   }
+
   .about-me {
-    width: 500px;
+    width: 100%;
+    max-width: 600px;
+    padding: 32px 28px;
   }
+
   .about-me h3 {
-    font-size: 22px;
-    letter-spacing: 6px;
+    font-size: 16px;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
   }
+
   .about-me p {
-    font-size: 28px;
-    line-height: 32px;
+    font-size: 19px;
+    line-height: 1.65;
   }
 }
+
 @media only screen and (min-width: 768px) {
-  .about-me {
-    width: 500px;
-    max-width: calc(100% - 70px);
-    transform: translateY(0%);
-  }
-  .about-me h3 {
-    font-size: 25px;
-    letter-spacing: 7px;
-  }
-  .about-me p {
-    font-size: 33px;
-    line-height: 36px;
-  }
   .about-section {
     opacity: 1;
+    scroll-margin-top: 84px;
+  }
+
+  .about-me {
+    max-width: 660px;
+    padding: 36px 32px;
+    transform: translateY(0%);
+  }
+
+  .about-me h3 {
+    font-size: 18px;
+    letter-spacing: 6px;
+  }
+
+  .about-me p {
+    font-size: 21px;
+    line-height: 1.6;
   }
 }
+
 @media only screen and (min-width: 1025px) {
   .about-section {
     width: var(--cWidth);
@@ -83,16 +118,40 @@
     height: var(--vh);
     padding: 0px;
     opacity: 1;
+    scroll-margin-top: 0;
   }
+
   .about-me {
     padding: 0px;
     width: 50%;
+    max-width: calc(100% - 70px);
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
   }
+
+  .about-me h3 {
+    font-size: 25px;
+    letter-spacing: 7px;
+    font-weight: 400;
+    margin-bottom: 15px;
+  }
+
+  .about-me h3::before {
+    display: none;
+  }
+
   .about-me p {
     font-size: 1.9vw;
+    font-weight: 600;
     line-height: 2.3vw;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+    color: inherit;
   }
 }
+
 @media only screen and (min-width: 1950px) {
   .about-me p {
     font-size: 2.5rem;
