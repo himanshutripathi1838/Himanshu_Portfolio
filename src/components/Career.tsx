@@ -1,5 +1,8 @@
+import { useEffect } from "react";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "./styles/Career.css";
 import { config } from "../config";
+import { setAllTimeline } from "./utils/GsapScroll";
 
 const getDisplayYear = (period: string) => {
   if (period.includes("Present")) return "NOW";
@@ -10,6 +13,29 @@ const getDisplayYear = (period: string) => {
 };
 
 const Career = () => {
+  useEffect(() => {
+    setAllTimeline();
+    const rafId = requestAnimationFrame(() => ScrollTrigger.refresh());
+
+    const handleCompactResize = () => {
+      if (window.innerWidth <= 1024) {
+        setAllTimeline();
+        ScrollTrigger.refresh();
+      }
+    };
+
+    window.addEventListener("resize", handleCompactResize);
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("resize", handleCompactResize);
+      const careerTrigger = ScrollTrigger.getById("career");
+      if (careerTrigger) {
+        careerTrigger.animation?.kill();
+        careerTrigger.kill();
+      }
+    };
+  }, []);
+
   return (
     <div className="career-section section-container">
       <div className="career-container">

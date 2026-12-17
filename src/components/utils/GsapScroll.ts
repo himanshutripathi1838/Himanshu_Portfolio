@@ -1,5 +1,8 @@
 import * as THREE from "three";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export function setCharTimeline(
   character: THREE.Object3D<THREE.Object3DEventMap> | null,
@@ -133,12 +136,20 @@ export function setCharTimeline(
 }
 
 export function setAllTimeline() {
+  const existingCareer = ScrollTrigger.getById("career");
+  if (existingCareer) {
+    existingCareer.animation?.kill();
+    existingCareer.kill();
+  }
+
+  const isCompact = window.innerWidth <= 1024;
   const careerTimeline = gsap.timeline({
     scrollTrigger: {
+      id: "career",
       trigger: ".career-section",
-      start: "top 50%",
-      end: "bottom 30%",
-      scrub: 1.5,
+      start: isCompact ? "top 75%" : "top 50%",
+      end: isCompact ? "bottom 65%" : "bottom 30%",
+      scrub: isCompact ? 1 : 1.5,
       invalidateOnRefresh: true,
     },
   });
