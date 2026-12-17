@@ -72,6 +72,10 @@ export function getHimanshuResponse(query: string): string {
     return `🙏 **Pooja Pandit Platform:**\n${p?.description || ""}\n\n• **Tech Stack:** ${p?.technologies}`;
   }
 
+  if (q.includes("workos") || q.includes("attendance") || q.includes("kotlin") || q.includes("jetpack")) {
+    return `📱 **WorkOS — Employee Attendance & Leave Management App:**\nEngineered the Android frontend in **Kotlin, Jetpack Compose, and Material 3** for employee attendance, leave requests, and manager workflows—featuring attendance calendar, activity timeline, monthly summary, office/remote/field-duty flows with photo capture, and REST API integration across 6 workflows.`;
+  }
+
   // 4. All Projects overview
   if (q.includes("project") || q.includes("work") || q.includes("kaam") || q.includes("portfolio")) {
     return `Here are some of my top projects:\n\n1. 🌾 **Agridoot** — Agriculture Management Portal (${config.projects[2]?.link || ""})\n2. 🩺 **CareConnect** — Healthcare Platform (${config.projects[0]?.link || ""})\n3. 💼 **Shiftlyin** — Student Job Marketplace (${config.projects[1]?.link || ""})\n4. 🚆 **Railway Pole Detection** — Computer Vision (YOLOv8 + OpenCV)\n5. 🛡️ **KidSafe Tracker** — Mobile Parent Tracking App (React Native + Expo)\n6. 🚀 **Kailora Labs** — Innovation Brand (${config.projects[5]?.link || ""})\n7. 🃏 **VDECK** — Mobile Card Game (React Native + Zustand)\n8. 📄 **Omni_Docs** — AI Document Processing\n9. 🙏 **Pooja Pandit** — Puja Booking Platform\n10. 🌐 **Prudent Systems Website** (${config.projects[6]?.link || ""})\n\nYou can click on "All Works" on the homepage to explore details of each project!`;
@@ -88,7 +92,7 @@ export function getHimanshuResponse(query: string): string {
     q.includes("mern") ||
     q.includes("database")
   ) {
-    return `🛠️ **My Tech Stack & Skills:**\n\n• **Languages:** Python, JavaScript, TypeScript, C++, C, HTML5, CSS3\n• **Frontend:** React.js, React Native, Tailwind CSS, Vite, GSAP\n• **Backend & APIs:** Node.js, Express.js, RESTful APIs, JWT, RBAC\n• **Databases:** MongoDB, MySQL, SQLite / Turso, Firebase\n• **AI & Computer Vision:** OpenCV, YOLOv8, Data Augmentation\n• **Tools & Platforms:** Git, GitHub, Postman, VS Code, Render, Vercel, Expo`;
+    return `🛠️ **My Tech Stack & Skills:**\n\n• **Languages:** Python, JavaScript, TypeScript, Kotlin, C++, C, SQL\n• **Frontend:** React.js, React Native, Expo, Jetpack Compose, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite\n• **Backend & APIs:** Node.js, Express.js, REST APIs, MQTT, JWT, RBAC\n• **Databases:** MongoDB, MySQL, SQLite / Turso, Firebase\n• **AI & Computer Vision:** OpenCV, YOLOv8, Object Detection, Data Augmentation\n• **Tools & Platforms:** Git, GitHub, Postman, VS Code, Vercel, Render, Cloudinary`;
   }
 
   // 6. Experience & Current Job
@@ -100,7 +104,7 @@ export function getHimanshuResponse(query: string): string {
     q.includes("internship") ||
     q.includes("company")
   ) {
-    return `💼 **Professional Experience:**\n\n1. **Software Engineer Trainee** at **Prudent Systems Pvt. Ltd.** (Present)\n   Contributing to frontend & backend implementation, API integration, application testing, and building maintainable web solutions.\n\n2. **AI/ML Intern** at **Prudent Systems Pvt. Ltd.** (2026)\n   Built a railway pole and TP number detection pipeline using Python, YOLOv8, and OpenCV with ~90% accuracy across 500+ annotated images.`;
+    return `💼 **Professional Experience:**\n\n1. **Software Engineer Trainee** at **Prudent Systems Pvt. Ltd.** (May 2026 – Present)\n   • **Railway Pole Detection System:** Trained YOLOv8 (~90% accuracy across 500+ annotated images; +15% generalization, -20% false positives).\n   • **WorkOS (Kotlin / Jetpack Compose):** Engineered employee attendance & leave management app frontend across 6 REST API workflows.\n   • **Agridoot & KidSafe Tracker:** Built 5-level role-based agriculture portal (Render + Turso) and React Native child-safety app (MQTT + Google Maps).`;
   }
 
   // 7. Education & College

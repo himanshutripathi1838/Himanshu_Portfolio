@@ -44,8 +44,8 @@ Profile:
 - Name: Himanshu Tripathi; based in Bhopal, Madhya Pradesh, India.
 - Role: Software Engineer focused on full-stack applications and computer vision.
 - Education: B.Tech in Computer Science Engineering at Sagar Institute of Science & Technology, Bhopal, 2022-2026; CGPA 7.53/10.
-- Core skills: Python, JavaScript, C++, C, React.js, TypeScript, Node.js, Express.js, MongoDB, MySQL, REST APIs, JWT, RBAC, OpenCV, and YOLOv8.
-- Current role: Software Engineer Trainee at Prudent Systems Pvt. Ltd., contributing to frontend and backend implementation, API integration, application testing, and maintainable software delivery.
+- Core skills: Python, JavaScript, TypeScript, Kotlin, C++, C, SQL, React.js, React Native, Expo, Jetpack Compose, Material 3, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite, Node.js, Express.js, REST APIs, MQTT, JWT, RBAC, MongoDB, MySQL, SQLite/Turso, Firebase, OpenCV, YOLOv8, Git, GitHub, Postman, Vercel, Render, Cloudinary.
+- Current role: Software Engineer Trainee at Prudent Systems Pvt. Ltd. (May 2026 - Present), working on Railway Pole Detection System (Python, YOLOv8, OpenCV), WorkOS Employee Attendance & Leave Management App (Kotlin, Jetpack Compose, Material 3, REST APIs), Agridoot, and KidSafe Tracker.
 - Previous 2026 role: AI/ML Intern at Prudent Systems Pvt. Ltd., working on railway pole detection with Python, YOLOv8, and OpenCV.
 - Achievements: OCI Foundations Associate, Cisco Python Essentials 1, top 10% at a national-level hackathon, and national semifinalist in a competitive online gaming event.
 - Public GitHub: github.com/himanshutripathi1838.

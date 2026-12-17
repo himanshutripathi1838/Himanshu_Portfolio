@@ -22,16 +22,16 @@ export const config = {
     {
       position: "Software Engineer Trainee",
       company: "Prudent Systems Pvt. Ltd.",
-      period: "Present",
+      period: "May 2026 - Present",
       location: "India",
-      description: "Working as a Software Engineer Trainee, contributing to software development, frontend and backend implementation, API integration, and application testing. Collaborating with the team to develop reliable, maintainable, and user-friendly software solutions while continuously improving technical skills and development practices.",
+      description: "Working as a Software Engineer Trainee, contributing to the Railway Pole Detection System (Python, YOLOv8, OpenCV), Frontend Development for WorkOS (Kotlin, Jetpack Compose, Material 3, REST APIs), Agridoot Agriculture Portal, and KidSafe Tracker.",
       responsibilities: [
-        "Contributing to frontend and backend implementation",
-        "Integrating APIs and testing applications",
-        "Building reliable and maintainable software",
-        "Collaborating with the development team",
+        "Engineered WorkOS employee attendance & leave app frontend in Kotlin and Jetpack Compose across 6 REST API workflows",
+        "Trained YOLOv8 railway pole detection model (~90% accuracy on 500+ images; +15% generalization, -20% false positives)",
+        "Built Agridoot full-stack 5-level role-based agriculture portal on Node.js & SQLite/Turso",
+        "Developed KidSafe Tracker cross-platform parent safety app with React Native, MQTT & Google Maps",
       ],
-      technologies: ["Frontend", "Backend", "API Integration", "Application Testing"],
+      technologies: ["Kotlin", "Jetpack Compose", "React Native", "Node.js", "Python", "YOLOv8"],
     },
     {
       position: "AI/ML Intern",
