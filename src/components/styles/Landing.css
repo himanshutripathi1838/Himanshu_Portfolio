@@ -29,7 +29,7 @@
     right: auto !important;
     bottom: auto !important;
     transform: none !important;
-    padding-top: 40px;
+    padding-top: 76px;
     margin-bottom: 20px;
     z-index: 10;
     text-align: center;
@@ -116,33 +116,29 @@
 
   /* Show mobile photo */
   .mobile-photo {
-    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     position: relative !important;
     width: 100%;
     max-width: 380px;
-    margin: 0 auto;
+    margin: 4px auto;
     z-index: 1;
     order: 2;
-    -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
     pointer-events: none;
     transform: none !important;
   }
 
-  .mobile-monogram {
-    display: grid;
-    width: min(70vw, 280px);
+  .mobile-profile-img {
+    display: block;
+    width: min(68vw, 260px);
     aspect-ratio: 1;
     margin: 0 auto;
-    place-items: center;
-    border: 1px solid rgba(194, 164, 255, 0.55);
+    object-fit: cover;
+    object-position: center;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, rgba(194, 164, 255, 0.3), rgba(13, 13, 18, 0.92) 65%);
-    box-shadow: 0 0 60px rgba(194, 164, 255, 0.25);
-    color: #fff;
-    font-size: clamp(4rem, 20vw, 7rem);
-    font-weight: 700;
-    letter-spacing: -0.08em;
+    border: 2px solid rgba(194, 164, 255, 0.55);
+    box-shadow: 0 0 50px rgba(194, 164, 255, 0.28);
   }
 
   .nav-fade {

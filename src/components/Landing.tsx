@@ -27,9 +27,15 @@ const Landing = ({ children }: PropsWithChildren) => {
               <span className="landing-h2-info">Full-Stack Developer</span>
             </h2>
           </div>
-          {/* Mobile identity mark - shown when the 3D character is hidden */}
+          {/* Mobile profile photo - shown when the 3D character is hidden */}
           <div className="mobile-photo">
-            <div className="mobile-monogram" aria-label={config.developer.fullName}>HT</div>
+            <img
+              className="mobile-profile-img"
+              src={`${import.meta.env.BASE_URL}images/himanshu.jpg`}
+              alt={config.developer.fullName}
+              loading="eager"
+              decoding="async"
+            />
           </div>
         </div>
         {children}
