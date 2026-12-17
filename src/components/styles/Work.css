@@ -296,6 +296,7 @@
   .work-section {
     height: auto;
     min-height: auto;
+    overflow-x: hidden;
   }
 
   .work-flex {
@@ -308,7 +309,7 @@
   .work-box {
     width: 100%;
     max-width: 100%;
-    padding: 30px 15px;
+    padding: 28px 14px;
     border-right: none;
     border-bottom: 1px solid #363636;
     gap: 20px;
@@ -319,18 +320,22 @@
   }
 
   .work-section h2 {
-    font-size: 36px;
+    font-size: clamp(30px, 8.5vw, 38px);
     margin-top: 50px;
     margin-bottom: 20px;
   }
 
   .work-title h3 {
-    font-size: 30px;
-    line-height: 30px;
+    font-size: clamp(24px, 7vw, 30px);
+    line-height: 1.1;
   }
 
   .work-info h4 {
-    font-size: 18px;
+    font-size: clamp(16px, 4.4vw, 18px);
+  }
+
+  .work-info>p {
+    width: 100%;
   }
 
   .work-image img {

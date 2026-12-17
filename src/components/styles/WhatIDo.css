@@ -437,13 +437,21 @@
 @media only screen and (max-width: 550px) {
   .whatIDO {
     place-items: inherit;
-    align-items: start;
-    justify-content: left;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 0 48px;
   }
 
   .what-box {
-    max-width: calc(100% - 25px);
+    width: 100%;
+    max-width: 100%;
     margin: 0;
+  }
+
+  .what-box h2 {
+    font-size: clamp(38px, 12vw, 55px);
+    line-height: 1.02;
+    margin: 24px 0 32px;
   }
 }
 
