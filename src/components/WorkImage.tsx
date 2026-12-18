@@ -32,6 +32,7 @@ const WorkImage = (props: Props) => {
     }
   };
 
+  const containerClass = isPortrait ? "work-image-in work-image-in-portrait" : "work-image-in";
   const imgClass = isPortrait ? "work-img work-img-portrait" : "work-img";
 
   return (
@@ -39,7 +40,7 @@ const WorkImage = (props: Props) => {
       {props.link ? (
         isExternalLink ? (
           <a
-            className="work-image-in"
+            className={containerClass}
             href={props.link}
             onMouseEnter={handleMouseEnter}
             onMouseLeave={() => setIsVideo(false)}
@@ -62,7 +63,7 @@ const WorkImage = (props: Props) => {
           </a>
         ) : (
           <Link
-            className="work-image-in"
+            className={containerClass}
             to={props.link}
             onMouseEnter={handleMouseEnter}
             onMouseLeave={() => setIsVideo(false)}
@@ -84,7 +85,7 @@ const WorkImage = (props: Props) => {
         )
       ) : (
         <div
-          className="work-image-in"
+          className={containerClass}
           onMouseEnter={handleMouseEnter}
           onMouseLeave={() => setIsVideo(false)}
           data-cursor={"disable"}

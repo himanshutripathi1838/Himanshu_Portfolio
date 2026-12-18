@@ -84,7 +84,7 @@
 
 .myworks-card-image {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -95,8 +95,7 @@
 .myworks-card-image img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
   transition: transform 0.3s ease;
 }
 
@@ -180,5 +179,27 @@
 
   .myworks-card-info {
     padding: 18px;
+  }
+
+  .myworks-card-image {
+    aspect-ratio: auto;
+  }
+
+  .myworks-card-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .myworks-card-image.myworks-card-image-portrait {
+    aspect-ratio: 16 / 10;
+    padding: 10px 0;
+  }
+
+  .myworks-card-image img.myworks-img-portrait {
+    width: auto;
+    height: 100%;
+    max-height: 185px;
   }
 }

@@ -7,7 +7,7 @@ import "./MyWorks.css";
 const ProjectImage = ({ src, alt }: { src: string; alt: string }) => {
   const [isPortrait, setIsPortrait] = useState(false);
   return (
-    <div className="myworks-card-image">
+    <div className={isPortrait ? "myworks-card-image myworks-card-image-portrait" : "myworks-card-image"}>
       <img
         className={isPortrait ? "myworks-img-portrait" : undefined}
         src={src}
