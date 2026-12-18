@@ -12,6 +12,7 @@ interface Props {
 const WorkImage = (props: Props) => {
   const [isVideo, setIsVideo] = useState(false);
   const [video, setVideo] = useState("");
+  const [isPortrait, setIsPortrait] = useState(false);
   const isExternalLink = Boolean(props.link && !props.link.startsWith("/"));
 
   const handleMouseEnter = async () => {
@@ -23,6 +24,15 @@ const WorkImage = (props: Props) => {
       setVideo(blobUrl);
     }
   };
+
+  const handleImageLoad = (e: React.SyntheticEvent<HTMLImageElement>) => {
+    const img = e.currentTarget;
+    if (img.naturalHeight > img.naturalWidth) {
+      setIsPortrait(true);
+    }
+  };
+
+  const imgClass = isPortrait ? "work-img work-img-portrait" : "work-img";
 
   return (
     <div className="work-image">
@@ -37,10 +47,17 @@ const WorkImage = (props: Props) => {
             rel="noopener noreferrer"
             data-cursor={"disable"}
           >
-            <div className="work-link">
+            <div className="work-link" aria-label="Open live project">
               <MdArrowOutward />
             </div>
-            <img src={props.image} alt={props.alt} loading="lazy" decoding="async" />
+            <img
+              className={imgClass}
+              src={props.image}
+              alt={props.alt}
+              loading="lazy"
+              decoding="async"
+              onLoad={handleImageLoad}
+            />
             {isVideo && <video src={video} autoPlay muted playsInline loop></video>}
           </a>
         ) : (
@@ -51,10 +68,17 @@ const WorkImage = (props: Props) => {
             onMouseLeave={() => setIsVideo(false)}
             data-cursor={"disable"}
           >
-            <div className="work-link">
+            <div className="work-link" aria-label="Open project">
               <MdArrowOutward />
             </div>
-            <img src={props.image} alt={props.alt} loading="lazy" decoding="async" />
+            <img
+              className={imgClass}
+              src={props.image}
+              alt={props.alt}
+              loading="lazy"
+              decoding="async"
+              onLoad={handleImageLoad}
+            />
             {isVideo && <video src={video} autoPlay muted playsInline loop></video>}
           </Link>
         )
@@ -65,7 +89,14 @@ const WorkImage = (props: Props) => {
           onMouseLeave={() => setIsVideo(false)}
           data-cursor={"disable"}
         >
-          <img src={props.image} alt={props.alt} loading="lazy" decoding="async" />
+          <img
+            className={imgClass}
+            src={props.image}
+            alt={props.alt}
+            loading="lazy"
+            decoding="async"
+            onLoad={handleImageLoad}
+          />
           {isVideo && <video src={video} autoPlay muted playsInline loop></video>}
         </div>
       )}

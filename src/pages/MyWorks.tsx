@@ -1,6 +1,28 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import { MdArrowOutward } from "react-icons/md";
 import { config } from "../config";
 import "./MyWorks.css";
+
+const ProjectImage = ({ src, alt }: { src: string; alt: string }) => {
+  const [isPortrait, setIsPortrait] = useState(false);
+  return (
+    <div className="myworks-card-image">
+      <img
+        className={isPortrait ? "myworks-img-portrait" : undefined}
+        src={src}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        onLoad={(e) => {
+          if (e.currentTarget.naturalHeight > e.currentTarget.naturalWidth) {
+            setIsPortrait(true);
+          }
+        }}
+      />
+    </div>
+  );
+};
 
 const MyWorks = () => {
   return (
@@ -21,9 +43,13 @@ const MyWorks = () => {
           const cardContent = (
             <>
               <div className="myworks-card-number">0{index + 1}</div>
-              <div className="myworks-card-image">
-                <img src={project.image} alt={project.title} loading="lazy" decoding="async" />
-              </div>
+              {project.link && (
+                <div className="myworks-card-live">
+                  <span>Live</span>
+                  <MdArrowOutward />
+                </div>
+              )}
+              <ProjectImage src={project.image} alt={project.title} />
               <div className="myworks-card-info">
                 <h3>{project.title}</h3>
                 <p className="myworks-card-category">{project.category}</p>

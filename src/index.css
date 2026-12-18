@@ -37,19 +37,26 @@ body {
   overflow: hidden;
 }
 
-/* Allow scrolling on mobile and tablet */
+/* Allow scrolling on mobile and tablet without duplicate scrollbars */
 @media only screen and (max-width: 1024px) {
+  html {
+    overflow-x: clip !important;
+    overflow-y: auto !important;
+    touch-action: manipulation;
+  }
+
   body {
-    overflow: auto !important;
+    overflow: visible !important;
+    overflow-x: clip !important;
     height: auto !important;
     min-height: 100vh !important;
     touch-action: manipulation;
   }
 
-  html {
-    overflow-x: hidden !important;
-    overflow-y: auto !important;
-    touch-action: manipulation;
+  .main-body,
+  .container-main {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
   }
 
   /* Ensure no fixed elements block scrolling */

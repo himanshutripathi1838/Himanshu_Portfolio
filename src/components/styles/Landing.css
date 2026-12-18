@@ -431,7 +431,13 @@ h2.landing-info-sub {
   }
 
   .nav-fade {
-    height: 95px;
+    height: 108px;
+    background-image: linear-gradient(
+      180deg,
+      rgba(11, 8, 12, 0.98) 0%,
+      rgba(11, 8, 12, 0.88) 65%,
+      transparent 100%
+    );
   }
 }
 

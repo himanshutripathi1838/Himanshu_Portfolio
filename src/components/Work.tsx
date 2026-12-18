@@ -5,6 +5,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useEffect } from "react";
 import { config } from "../config";
 import { Link } from "react-router-dom";
+import { MdArrowOutward } from "react-icons/md";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -58,6 +59,7 @@ const Work = () => {
       ScrollTrigger.getById("work")?.kill();
     };
   }, []);
+
   return (
     <div className="work-section" id="work">
       <div className="work-container section-container">
@@ -71,15 +73,35 @@ const Work = () => {
                 <div className="work-title">
                   <h3>0{index + 1}</h3>
 
-                  <div>
+                  <div className="work-title-meta">
                     <h4>{project.title}</h4>
                     <p>{project.category}</p>
                   </div>
                 </div>
-                <h4>Tools and features</h4>
-                <p>{project.technologies}</p>
+                <h4 className="work-tools-heading">Tools and features</h4>
+                <p className="work-tech-plain">{project.technologies}</p>
+                <p className="work-mobile-desc">{project.description}</p>
+                <div className="work-tech-pills">
+                  {project.technologies.split(",").map((tech) => (
+                    <span className="work-tech-pill" key={tech.trim()}>
+                      {tech.trim()}
+                    </span>
+                  ))}
+                </div>
               </div>
               <WorkImage image={project.image} alt={project.title} link={project.link} />
+              {project.link && (
+                <a
+                  className="work-mobile-live"
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cursor="disable"
+                >
+                  <span>View Live Project</span>
+                  <MdArrowOutward />
+                </a>
+              )}
             </div>
           ))}
           {/* See All Works Button */}
